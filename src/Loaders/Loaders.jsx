@@ -28,6 +28,7 @@ import Loader27 from '../Components/Loaders/Loader27/Loader'
 import Loader28 from '../Components/Loaders/Loader28/Loader'
 import Loader29 from '../Components/Loaders/Loader29/Loader'
 import Loader30 from '../Components/Loaders/Loader30/Loader'
+import Loader31 from '../Components/Loaders/Loader31/Loader'
 
 const LoadersData = [
     {
@@ -1831,6 +1832,109 @@ const LoadersData = [
 }
     `,
         component: <Loader30/>
+    },
+    {
+        id: 31,
+        category: 'rectangle',
+        react:
+`
+<div className='loader'>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+    `,
+        css:
+`
+.loader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: .4rem;
+}
+
+.loader span {
+    height: .9rem;
+    aspect-ratio: 1;
+    background-color: #fff;
+    border-radius: .1rem;
+    opacity: .2;
+}
+
+.loader span:nth-child(1) {
+    animation: rec1 1s linear infinite;
+}
+
+.loader span:nth-child(2) {
+    animation: rec2 1s linear infinite;
+}
+
+.loader span:nth-child(3) {
+    animation: rec3 1s linear infinite;
+}
+
+.loader span:nth-child(4) {
+    animation: rec4 1s linear infinite;
+}
+
+.loader span:nth-child(5) {
+    animation: rec5 1s linear infinite;
+}
+
+@keyframes rec1 {
+
+    20%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes rec2 {
+    20% {
+        opacity: .2;
+    }
+
+    40%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes rec3 {
+    40% {
+        opacity: .2;
+    }
+
+    60%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes rec4 {
+    60% {
+        opacity: .2;
+    }
+
+    80%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes rec5 {
+    80% {
+        opacity: .2;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+    `,
+        component: <Loader31/>
     }
 ]
 
