@@ -29,6 +29,7 @@ import Loader28 from '../Components/Loaders/Loader28/Loader'
 import Loader29 from '../Components/Loaders/Loader29/Loader'
 import Loader30 from '../Components/Loaders/Loader30/Loader'
 import Loader31 from '../Components/Loaders/Loader31/Loader'
+import Loader32 from '../Components/Loaders/Loader32/Loader'
 
 const LoadersData = [
     {
@@ -1935,6 +1936,104 @@ const LoadersData = [
 }
     `,
         component: <Loader31/>
+    },
+    {
+        id: 32,
+        category: 'rectangle',
+        react:
+`
+<div className='loader'>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+    `,
+        css:
+`
+.loader {
+    display: flex;
+    flex-direction: row;
+    gap: .5rem;
+}
+
+.loader span {
+    width: .9rem;
+    aspect-ratio: 1;
+    background-color: #fff;
+    border-radius: .1rem;
+}
+
+.loader span:nth-child(1) {
+    animation: rec1 1s linear infinite;
+}
+
+.loader span:nth-child(2) {
+    animation: rec2 1s linear infinite;
+}
+
+.loader span:nth-child(3) {
+    animation: rec3 1s linear infinite;
+}
+
+.loader span:nth-child(4) {
+    animation: rec4 1s linear infinite;
+}
+
+@keyframes rec1 {
+    12.5% {
+        transform: translateY(-.7rem);
+
+    }
+
+    25% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes rec2 {
+    25% {
+        transform: translateY(0);
+    }
+
+    32.5% {
+        transform: translateY(-.7rem);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes rec3 {
+    50% {
+        transform: translateY(0);
+    }
+
+    62.5% {
+        transform: translateY(-.7rem);
+    }
+
+    75% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes rec4 {
+    75% {
+        transform: translateY(0);
+    }
+
+    82.5% {
+        transform: translateY(-.7rem);
+    }
+
+    100% {
+        transform: translate(0);
+    }
+}
+    `,
+        component: <Loader32/>
     }
 ]
 
