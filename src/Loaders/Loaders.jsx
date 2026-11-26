@@ -30,6 +30,7 @@ import Loader29 from '../Components/Loaders/Loader29/Loader'
 import Loader30 from '../Components/Loaders/Loader30/Loader'
 import Loader31 from '../Components/Loaders/Loader31/Loader'
 import Loader32 from '../Components/Loaders/Loader32/Loader'
+import Loader33 from '../Components/Loaders/Loader33/Loader'
 
 const LoadersData = [
     {
@@ -2034,6 +2035,101 @@ const LoadersData = [
 }
     `,
         component: <Loader32/>
+    },
+    {
+        id : 33,
+        category : 'circle',
+        react :
+`
+<div className='loader'>
+    <div className='circle'></div>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+    `,  
+        css :
+`
+.loader {
+    position: relative;
+    width: 4.5rem;
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 1.5rem;
+    aspect-ratio: 1;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+.loader span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 0%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    opacity: 1;
+}
+
+.loader span:nth-child(1) {
+    animation: ring1 1s linear infinite;
+}
+
+.loader span:nth-child(2) {
+    animation: ring2 1s linear infinite;
+}
+
+.loader span:nth-child(3) {
+    animation: ring2 1s linear infinite;
+}
+
+.loader span:nth-child(4) {
+    animation: ring3 1s linear infinite;
+}
+
+@keyframes ring1 {
+
+    25%,
+    100% {
+        height: 100%;
+        opacity: 0;
+    }
+}
+
+@keyframes ring2 {
+
+    50%,
+    100% {
+        height: 100%;
+        opacity: 0;
+    }
+}
+
+@keyframes ring3 {
+
+    75%,
+    100% {
+        height: 100%;
+        opacity: 0;
+    }
+}
+
+@keyframes ring4 {
+    100% {
+        height: 100%;
+        opacity: 0;
+    }
+}
+    `,
+        component : <Loader33/>
     }
 ]
 
