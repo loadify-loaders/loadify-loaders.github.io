@@ -31,6 +31,7 @@ import Loader30 from '../Components/Loaders/Loader30/Loader'
 import Loader31 from '../Components/Loaders/Loader31/Loader'
 import Loader32 from '../Components/Loaders/Loader32/Loader'
 import Loader33 from '../Components/Loaders/Loader33/Loader'
+import Loader34 from '../Components/Loaders/Loader34/Loader'
 
 const LoadersData = [
     {
@@ -2130,6 +2131,111 @@ const LoadersData = [
 }
     `,
         component : <Loader33/>
+    },
+    {
+        id : 34,
+        category : 'bars',
+        'react' :
+`
+<div className='loader'>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+    `,
+    'css' :
+`
+.loader {
+    width: auto;
+    height: 3rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .2rem;
+}
+
+.loader span {
+    width: .3rem;
+    background-color: #fff;
+    border-radius: .5rem;
+}
+
+.loader span:nth-child(1) {
+    height: 100%;
+    animation: four 2s ease infinite;
+}
+
+.loader span:nth-child(2) {
+    height: 75%;
+    animation: three 2s ease infinite;
+}
+
+.loader span:nth-child(3) {
+    height: 50%;
+    animation: two 2s ease infinite;
+}
+
+.loader span:nth-child(4) {
+    height: 25%;
+    animation: one 2s ease infinite;
+}
+
+.loader span:nth-child(5) {
+    height: 25%;
+    animation: one 2s ease infinite;
+}
+
+.loader span:nth-child(6) {
+    height: 50%;
+    animation: two 2s ease infinite;
+}
+
+.loader span:nth-child(7) {
+    height: 75%;
+    animation: three 2s ease infinite;
+}
+
+.loader span:nth-child(8) {
+    height: 100%;
+    animation: four 2s ease infinite;
+}
+
+@keyframes one {
+
+    12.5%,
+    50% {
+        height: 100%;
+    }
+}
+
+@keyframes two {
+
+    25%,
+    50% {
+        height: 75%;
+    }
+}
+
+@keyframes three {
+
+    37.5%,
+    50% {
+        height: 50%;
+    }
+}
+
+@keyframes four {
+    50% {
+        height: 25%;
+    }
+}
+    `,
+        component : <Loader34/>
     }
 ]
 
